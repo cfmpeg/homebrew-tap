@@ -1,11 +1,10 @@
-# cfmpeg Homebrew Tap
+# cfmpeg Homebrew tap
 
-Homebrew formulae for cfmpeg.
+Install [cfmpeg](https://github.com/cfmpeg/cfmpeg-cli) on macOS or Linux.
 
-Install cfmpeg with:
-
-```bash
-brew tap cfmpeg/cfmpeg-homebrew-tap https://github.com/cfmpeg/cfmpeg-homebrew-tap.git
-brew install cfmpeg/cfmpeg-homebrew-tap/cfmpeg
+```sh
+brew install cfmpeg/tap/cfmpeg
+cfmpeg --version
 ```
 
+Run `cfmpeg auth login` to connect your account. The [CLI documentation](https://cfmpeg.com/docs) covers your first encode and how to download the output again.
